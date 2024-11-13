@@ -6,3 +6,4 @@
 *.sln
 .vsconfig
 *.csproj
+Assets/DemoPackage.meta
