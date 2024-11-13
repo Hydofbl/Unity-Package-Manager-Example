@@ -1,0 +1,25 @@
+{
+  "name": "com.Naisu.DemoPackage",
+  "version": "1.0.0",
+  "displayName": "Demo Package",
+  "description": "This is a Demo Package for the Unity Package Manager",
+  "unity": "2022.3",
+  "dependencies": {
+    "com.unity.textmeshpro": "3.0.6"
+ },
+ "keywords": [
+    "demo",
+    "upm",
+    "template"
+  ],
+ "samples": [
+  {
+    "displayName": "Demo Sample 1",
+    "description": "Demonstrates a simple sample with a script",
+    "path": "Samples~/DemoSample1"
+  }
+ ],
+  "author": {
+	  "name": "Hidayet Furkan Birel"
+  }
+}
