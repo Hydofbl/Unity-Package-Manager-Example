@@ -1,3 +1,6 @@
+## [1.0.4] - 13 November 2024
+ - Fix the version problem
+ 
 ## [1.0.3] - 13 November 2024
  - - - -
  
