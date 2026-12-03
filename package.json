@@ -1,6 +1,6 @@
 {
-  "name": "com.Naisu.DemoPackage",
-  "version": "1.0.0",
+  "name": "com.naisu.demopackage",
+  "version": "1.0.4",
   "displayName": "Demo Package",
   "description": "This is a Demo Package for the Unity Package Manager",
   "unity": "2022.3",
